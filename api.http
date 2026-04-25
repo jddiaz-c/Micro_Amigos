@@ -1,0 +1,31 @@
+### consultar todos los amigos
+GET http://127.0.0.1:8080/amigos
+
+### consultar amigo
+GET http://127.0.0.1:8080/amigos/1
+
+### crear amigo
+POST http://localhost:8080/amigos
+Content-Type: application/json
+
+{
+    "nombre": "Dani",
+    "apodo": "danisex",
+    "telefono": "12345",
+    "email": "dani@test.com"
+}
+
+### modificar amigo
+PUT http://127.0.0.1:8080/amigos/1
+Content-Type: application/json
+
+{
+    "nombre": "Dani",
+    "apodo": "daniluxx",
+    "telefono": "12345",
+    "email": "dani@test.com"
+}
+
+### borrar amigo
+DELETE http://127.0.0.1:8080/amigos/3
+
